@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual envs
+venv/
+env/
+.venv/
+.env
+
+# Gradio
+flagged/
+gradio_cached_examples/
+.gradio/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Models / weights
+*.ckpt
+*.safetensors
+*.pt
+*.bin
